@@ -1,0 +1,9 @@
+import wikipedia
+
+wikipedia.set_land = ('eng')
+
+page = wikipedia.page("Weimar Republic")
+content = page.content
+
+with open("weimar_republic.txt", "w", encoding="utf-8") as i:
+    i.write(content)
